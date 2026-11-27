@@ -118,3 +118,9 @@ footer .legal { margin-top: 18px; max-width: 760px; }
 @media (max-width: 420px) {
   .top nav a:first-child { display: none; }
 }
+
+/* The Android test's two steps (android.html) */
+.steps { list-style: none; padding: 0; margin: 0; }
+.steps li { margin-top: 8px; }
+a.step { display: block; text-align: center; padding: 16px 18px; border-radius: 12px; background: #ffd000; color: #0c0a07; font-weight: 700; text-decoration: none; }
+a.step:hover, a.step:focus-visible { background: #ffe04d; }

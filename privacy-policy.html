@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=2">
+<link rel="stylesheet" href="/style.css?v=3">
 </head>
 <body>
 
@@ -94,7 +94,11 @@ Kit, which comes through Google Play services; the photos aren’t uploaded.</p>
 ads, and once you have it the app no longer starts the ad services.
 Purchases are handled by Apple on iPhone and iPad and by Google Play on
 Android; I never see your payment details. Premium’s iCloud sync keeps
-your progress in your own iCloud account, which I can’t see.</p>
+your progress in your own iCloud account, which I can’t see. On Android,
+Premium’s sync is off until you switch it on and agree on Google’s own
+screen; it then keeps your progress in a hidden app folder of your own
+Google Drive, which only Camo Track on your devices can read and which I
+can’t see. Nothing else in your Drive is visible to the app.</p>
 <p>On Android, your progress and settings are included in Android’s own
 backup to your Google account, so they come back when you set up a new
 phone. That backup is Google’s, and I can’t see it; you can turn it off
@@ -109,9 +113,13 @@ jsDelivr, GitHub and this website, which see your IP address as any
 website does.</p>
 <h2 id="notifications">Notifications</h2>
 <p>If you allow notifications, the app on iPhone and iPad tells this website the push token Apple gives it for your device, along with the app’s language and version, so that announcements of new seasons, events and camos can reach you as soon as they’re out. Nothing else about you or your progress is sent. The token is used only to send those announcements, never for advertising or tracking, and it is deleted as soon as Apple reports it no longer works (for example after the app is deleted). If you turn notifications off, no more announcements are sent; to have the token removed straight away, email the address below.</p>
-<p>On Android, the app checks for new content itself every few hours and
-shows the notification from your device; no token or other information
-is sent for it.</p>
+<p>On Android it works the same way through Google’s Firebase Cloud
+Messaging: if you allow notifications, the app tells this website the
+push token Google gives it, along with the app’s language and version,
+and nothing else. The token is deleted as soon as Google reports it no
+longer works, and the app stops registering it when you turn
+notifications off. The app also checks for new content itself every few
+hours, so announcements still arrive without a token.</p>
 <h2 id="stream-overlay">Stream Overlay</h2>
 <p>The stream overlay is off until you switch it on. While it’s on, the
 app sends this website the camo figures it shows (the game, mode and
@@ -153,11 +161,15 @@ Android clear its storage (Settings &gt; Apps &gt; Camo Track &gt;
 Storage &gt; Clear storage). Android’s own backup of the app is kept in
 your Google account and can be removed under Settings &gt; Google &gt;
 Backup; on iPhone and iPad, Premium’s iCloud copy can be removed under
-Settings &gt; [your name] &gt; iCloud &gt; Manage Storage.</li>
+Settings &gt; [your name] &gt; iCloud &gt; Manage Storage. On Android,
+Premium’s sync copy can be removed in Google Drive under Settings &gt;
+Manage apps &gt; Camo Track &gt; Delete hidden app data, and the app’s
+access taken away in your Google Account under Security &gt; Your
+connections to third-party apps.</li>
 <li><strong>The stream overlay:</strong> switching it off deletes its
 figures and channel name from this website straight away.</li>
-<li><strong>Push notifications (iPhone and iPad):</strong> turning them
-off stops them; the token is deleted once it stops working.</li>
+<li><strong>Push notifications:</strong> turning them off stops them;
+the token is deleted once it stops working.</li>
 <li><strong>Anything else:</strong> email <a
 href="mailto:support@camo-track.app">support@camo-track.app</a> with
 “Delete my data” and the app’s name, and I’ll delete any push token,
