@@ -50,9 +50,15 @@
 "ct.whatsnew.moregames.title": "Altri sei giochi",
 "ct.whatsnew.moregames.body": "Black Ops 4 (con Blackout e Zombi), Black Ops III, Modern Warfare (2019), Black Ops Cold War, Vanguard e Black Ops II arrivano nell’app, ognuno con le sue armi e mimetiche.",
 "ct.whatsnew.autocamos.title": "L’Oro arriva da solo",
-"ct.whatsnew.autocamos.body": "Nei giochi più vecchi Oro, Diamante e Materia oscura si spuntano da soli quando il gioco li assegna, e dicono cosa manca. Tocca un contatore per scrivere il tuo totale."
+"ct.whatsnew.autocamos.body": "Nei giochi più vecchi Oro, Diamante e Materia oscura si spuntano da soli quando il gioco li assegna, e dicono cosa manca. Tocca un contatore per scrivere il tuo totale.",
+"ct.transfer.title": "Importare i tuoi progressi di %s dal web?",
+"ct.transfer.body": "Quello che hai spuntato su camo-track.app viene aggiunto all'app. I contatori possono solo salire, quindi non perdi nulla di ciò che hai tracciato qui.",
+"ct.transfer.import": "Importa",
+"ct.transfer.cancel": "Annulla",
+"ct.transfer.done": "Progressi importati.",
+"ct.transfer.nothing": "Niente di nuovo da importare: l'app ha già tutto.",
+"ct.transfer.expired": "Impossibile recuperare quei progressi",
+"ct.transfer.expired_body": "I link per spostare i progressi durano un giorno e serve una connessione. Creane uno nuovo dal tracker sul computer."
 },
-"plurals": {
-
-}
+"plurals": {}
 }
