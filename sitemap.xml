@@ -1,7 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://camo-track.app/</loc></url>
-  <url><loc>https://camo-track.app/support</loc></url>
-  <url><loc>https://camo-track.app/android</loc></url>
-  <url><loc>https://camo-track.app/privacy-policy</loc></url>
+  <url><loc>https://camo-track.app/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://camo-track.app/mw4-camo-tracker</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://camo-track.app/bo7-camo-tracker</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://camo-track.app/bo6-camo-tracker</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://camo-track.app/mw3-camo-tracker</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://camo-track.app/mw2-camo-tracker</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://camo-track.app/vanguard-camo-tracker</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://camo-track.app/cold-war-camo-tracker</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://camo-track.app/mw2019-camo-tracker</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://camo-track.app/bo4-camo-tracker</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://camo-track.app/bo3-camo-tracker</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://camo-track.app/bo2-camo-tracker</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://camo-track.app/support</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://camo-track.app/android</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://camo-track.app/privacy-policy</loc><lastmod>2026-11-27</lastmod></url>
 </urlset>
