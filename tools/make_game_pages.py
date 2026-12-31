@@ -10,6 +10,7 @@ import json, re, os, html, collections
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'CamoTracker', 'MW4CamoTracker', 'Resources', '')
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '')
 APP = 'https://apps.apple.com/app/id6775247927'
+PLAY = 'https://play.google.com/store/apps/details?id=app.camotrack.android'
 TODAY = '2026-12-10'
 UPDATED = 'December 2026'
 
@@ -30,47 +31,47 @@ MODE_CLASS = {'multiplayer': 'mp', 'warzone': 'wz', 'dmz': 'dmz'}
 META = {
  'mw4': dict(slug='mw4-camo-tracker', kw='MW4',
    title='MW4 Camo Tracker: Modern Warfare 4 Camos, Mastery & DMZ | Camo Track',
-   desc='Track every Modern Warfare 4 camo in Multiplayer, Warzone and DMZ: Gold, Platinum, Harmonic Break, Divergence, the Mastery camos, Pyroclast and the Hajin DMZ map. Free on iPhone and iPad.',
+   desc='Track every Modern Warfare 4 camo in Multiplayer, Warzone and DMZ: Gold, Platinum, Harmonic Break, Divergence, the Mastery camos, Pyroclast and the Hajin DMZ map. Free on iPhone, iPad and Android.',
    line='Gold to Divergence, every Mastery camo, Deepfield and the Pyroclast prestige camos'),
  'bo7': dict(slug='bo7-camo-tracker', kw='BO7',
    title='BO7 Camo Tracker: Black Ops 7 Camos, Mastery & Prestige | Camo Track',
-   desc='Track every Black Ops 7 camo in Multiplayer, Zombies, Warzone and Endgame: Shattered Gold to Singularity, Infestation, Apocalypse, Genesis, Cold Snap and Nexus Horizon. Free on iPhone and iPad.',
+   desc='Track every Black Ops 7 camo in Multiplayer, Zombies, Warzone and Endgame: Shattered Gold to Singularity, Infestation, Apocalypse, Genesis, Cold Snap and Nexus Horizon. Free on iPhone, iPad and Android.',
    line='Shattered Gold to Singularity, plus Cold Snap and Nexus Horizon'),
  'bo6': dict(slug='bo6-camo-tracker', kw='BO6',
    title='BO6 Camo Tracker: Black Ops 6 Camos to Dark Matter | Camo Track',
-   desc='Track every Black Ops 6 camo in Multiplayer, Zombies and Warzone: Gold to Dark Matter, Mystic Gold to Nebula and Gold Tiger to Abyss. Free on iPhone and iPad.',
+   desc='Track every Black Ops 6 camo in Multiplayer, Zombies and Warzone: Gold to Dark Matter, Mystic Gold to Nebula and Gold Tiger to Abyss. Free on iPhone, iPad and Android.',
    line='Gold to Dark Matter'),
  'mw3': dict(slug='mw3-camo-tracker', kw='MW3',
    title='MW3 Camo Tracker: Modern Warfare III Camos to Interstellar | Camo Track',
-   desc='Track every Modern Warfare III camo in Multiplayer and Zombies: Gilded to Interstellar, Golden Enigma to Borealis, mastery badges and the weapon XP camos. Free on iPhone and iPad.',
+   desc='Track every Modern Warfare III camo in Multiplayer and Zombies: Gilded to Interstellar, Golden Enigma to Borealis, mastery badges and the weapon XP camos. Free on iPhone, iPad and Android.',
    line='Gilded to Interstellar and Golden Enigma to Borealis'),
  'mw2': dict(slug='mw2-camo-tracker', kw='MW2',
    title='MW2 Camo Tracker: Modern Warfare II Camos to Orion | Camo Track',
-   desc='Track every Modern Warfare II camo: Gold to Orion in Multiplayer and Golden Ivory to Bioluminescent in Zombies, with the mastery badges. Free on iPhone and iPad.',
+   desc='Track every Modern Warfare II camo: Gold to Orion in Multiplayer and Golden Ivory to Bioluminescent in Zombies, with the mastery badges. Free on iPhone, iPad and Android.',
    line='Gold to Orion and Golden Ivory to Bioluminescent'),
  'vanguard': dict(slug='vanguard-camo-tracker', kw='Vanguard',
    title='Vanguard Camo Tracker: Gold to Atomic & Dark Aether | Camo Track',
-   desc='Track every Call of Duty: Vanguard camo in Multiplayer and Zombies, from the first camo to Gold, Diamond, Atomic, Golden Viper, Plague Diamond and Dark Aether. Free on iPhone and iPad.',
+   desc='Track every Call of Duty: Vanguard camo in Multiplayer and Zombies, from the first camo to Gold, Diamond, Atomic, Golden Viper, Plague Diamond and Dark Aether. Free on iPhone, iPad and Android.',
    line='Gold to Atomic and Golden Viper to Dark Aether'),
  'bocw': dict(slug='cold-war-camo-tracker', kw='Cold War',
    title='Cold War Camo Tracker: Gold to DM Ultra & Dark Aether | Camo Track',
-   desc='Track every Black Ops Cold War camo in Multiplayer and Zombies: 35 camos per weapon, then Gold, Diamond, DM Ultra, Golden Viper, Plague Diamond and Dark Aether. Free on iPhone and iPad.',
+   desc='Track every Black Ops Cold War camo in Multiplayer and Zombies: 35 camos per weapon, then Gold, Diamond, DM Ultra, Golden Viper, Plague Diamond and Dark Aether. Free on iPhone, iPad and Android.',
    line='Gold to DM Ultra and Golden Viper to Dark Aether'),
  'mw19': dict(slug='mw2019-camo-tracker', kw='MW 2019',
    title='MW 2019 Camo Tracker: Modern Warfare (2019) to Damascus | Camo Track',
-   desc='Track every Modern Warfare (2019) camo challenge, all 100 per weapon, then Gold, Platinum and Damascus. Free on iPhone and iPad.',
+   desc='Track every Modern Warfare (2019) camo challenge, all 100 per weapon, then Gold, Platinum and Damascus. Free on iPhone, iPad and Android.',
    line='Gold to Damascus'),
  'bo4': dict(slug='bo4-camo-tracker', kw='BO4',
    title='BO4 Camo Tracker: Black Ops 4 & Blackout Camos to Dark Matter | Camo Track',
-   desc='Track every Black Ops 4 camo in Multiplayer, Zombies and Blackout: the camo challenges, then Gold, Diamond and Dark Matter. Free on iPhone and iPad.',
+   desc='Track every Black Ops 4 camo in Multiplayer, Zombies and Blackout: the camo challenges, then Gold, Diamond and Dark Matter. Free on iPhone, iPad and Android.',
    line='Gold to Dark Matter, with Blackout'),
  'bo3': dict(slug='bo3-camo-tracker', kw='BO3',
    title='BO3 Camo Tracker: Black Ops III Camos to Dark Matter | Camo Track',
-   desc='Track every Black Ops III camo: the Multiplayer challenges, Gold, Diamond and Dark Matter, plus the Zombies camos. Free on iPhone and iPad.',
+   desc='Track every Black Ops III camo: the Multiplayer challenges, Gold, Diamond and Dark Matter, plus the Zombies camos. Free on iPhone, iPad and Android.',
    line='Gold to Dark Matter'),
  'bo2': dict(slug='bo2-camo-tracker', kw='BO2',
    title='BO2 Camo Tracker: Black Ops II Camos, Gold & Diamond | Camo Track',
-   desc='Track every Black Ops II camo challenge, from DEVGRU to Skulls, then Gold and Diamond on every weapon. Free on iPhone and iPad.',
+   desc='Track every Black Ops II camo challenge, from DEVGRU to Skulls, then Gold and Diamond on every weapon. Free on iPhone, iPad and Android.',
    line='Gold and Diamond'),
 }
 
@@ -417,8 +418,8 @@ def build(g, order):
     body = f'''<main class="wrap page game-page">
 <p class="crumbs"><a href="/">Camo Track</a> › {esc(name)}</p>
 <h1>{esc(m['kw'])} camo tracker</h1>
-<p class="lede">Camo Track keeps every {esc(name)} camo challenge in one place on iPhone and iPad: {esc(join_list(mode_labels))}, {esc(m['line'])}. Every weapon shows the exact challenge, and the game keeps its own progress next to the other ten Call of Duty games in the app.</p>
-<div class="cta"><a href="{APP}"><img src="/img/app-store-badge.svg" alt="Download Camo Track on the App Store" width="162" height="54"></a></div>
+<p class="lede">Camo Track keeps every {esc(name)} camo challenge in one place on iPhone, iPad and Android: {esc(join_list(mode_labels))}, {esc(m['line'])}. Every weapon shows the exact challenge, and the game keeps its own progress next to the other ten Call of Duty games in the app.</p>
+<div class="cta"><a href="{APP}"><img src="/img/app-store-badge.svg" alt="Download Camo Track on the App Store" width="162" height="54"></a><a href="{PLAY}"><img src="/img/google-play-badge.png" alt="Get Camo Track on Google Play" width="181" height="54"></a></div>
 <p class="note">You enter your own progress: no app can read it from the game. Data as of {UPDATED}; new weapons and camos reach the app without an update.</p>
 
 <h2>The {esc(m['kw'])} grind at a glance</h2>
